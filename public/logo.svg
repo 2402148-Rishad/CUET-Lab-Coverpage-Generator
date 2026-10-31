@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-label="CUET Logo">
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="48" fill="none" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="60" y="52" text-anchor="middle" font-family="Times New Roman, serif" font-size="22" font-weight="bold" fill="#1e3a5f">CUET</text>
+  <text x="60" y="72" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" fill="#1e3a5f">Chittagong</text>
+  <text x="60" y="84" text-anchor="middle" font-family="Times New Roman, serif" font-size="9" fill="#1e3a5f">University</text>
+</svg>
